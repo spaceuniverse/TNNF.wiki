@@ -1,3 +1,5 @@
 Example for image and autoencoder
 
-[[media/data.png]]
+
+
+![](https://raw.githubusercontent.com/spaceuniverse/TNNF/master/media/data.png)
