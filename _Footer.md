@@ -1,3 +1,3 @@
 **(=**
 
-...be inspired. Seriously.
+...be inspired. *Seriously.*
