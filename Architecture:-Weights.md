@@ -1,4 +1,4 @@
-Since **July, 18** *(rev 010c1e205b40452af70fe883a15d45af051d1a48)* we use new weights internal architecture.
+Since **July, 18** *(SHA: 010c1e205b40452af70fe883a15d45af051d1a48)* we use new weights internal architecture.
 
 In two words: our *weights* (self.varWeights) is *list* of *dictionaries*.
 
