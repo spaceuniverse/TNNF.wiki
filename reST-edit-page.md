@@ -1,5 +1,5 @@
 * [Python installation](#Python installation)
-* Dependencies (numpy, cuda, theano etc.)
+* [Dependencies](#Dependencies) (numpy, cuda, theano etc.)
 * SSBrain installation
 
 ### Python installation
@@ -33,3 +33,5 @@ user$ sudo yum install python
    ```cmd
 C:\Users\user> python -V
    ```
+
+### Dependencies
