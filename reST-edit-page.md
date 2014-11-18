@@ -1,5 +1,5 @@
 * [Python installation](#Python installation)
-* [Dependencies](#Dependencies) (numpy, cuda, theano etc.)
+* [Dependencies](#dependencies) (numpy, cuda, theano etc.)
 * SSBrain installation
 
 ### Python installation
