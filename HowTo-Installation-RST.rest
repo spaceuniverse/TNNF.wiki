@@ -91,7 +91,8 @@ The only thing you need:
 #. Download latest version from GitHub
 #. Import it using standard Python syntax:
 
-.. code:: python
+   .. code:: python
 
-   import fTheanoNNclassCORE 
+      import fTheanoNNclassCORE 
+
 #. You are ready to go!
