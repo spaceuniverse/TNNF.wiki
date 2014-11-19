@@ -1,0 +1,7 @@
+#. first
+
+   .. code:: python
+
+      print 'Hello world!' #Let's rock!
+
+#. second
