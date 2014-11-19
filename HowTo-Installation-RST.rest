@@ -1,41 +1,42 @@
-
-
-    Python installation
-    Dependencies (numpy, cuda, theano etc.)
-    SSBrain installation
+* Python installation
+* Dependencies (numpy, cuda, theano etc.)
+* SSBrain installation
 
 Python installation
+-------------------
 
-We use Python 2.7.4+
+We use Python **2.7.4+**
 It is true that some (or all) of libraries may work with Python3, but we didn't test this case.
 
-    Linux:
-    Python included in most recent distributive and you can easily run it and check its version.
+* | Linux
+  | Python included in most recent distributive and you can easily run it and check its version.
 
-    In console:
+  In console::
 
-    user$ python -V
+     user$ python -V
 
-    If you don't have Python, you can easily installed it on most distributive executing:
-        For Ubuntu/Debian:
+  If you don't have Python, you can easily installed it on most distributive executing:
 
-    user$ sudo apt-get install python
+  * For Ubuntu/Debian::
 
-        For Red Hat/CentOS:
+      user$ sudo apt-get install python
 
-    user$ sudo yum install python
+  * For Red Hat/CentOS::
 
-        or equivalent for your UNIX based OS.
+      user$ sudo yum install python
 
-    Windows:
-    Choose and download correct version for your system from here.
-    Then run and proceed with installation.
+  or equivalent for your UNIX based OS.
 
-    To check python's version run:
+* | Windows:
+  | Choose and download correct version for your system from `here <https://www.python.org/downloads/>`_.
+  | Then run and proceed with installation.
+
+  To check python's version run::
 
     C:\Users\user> python -V
 
 Dependencies
+-------------------
 
 Here are libraries that should be installed before running code:
 
