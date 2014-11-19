@@ -61,14 +61,12 @@ It is obvious Theano's advantage that its (properly written) code is easily can 
 There is nothing special you have to do to run it on CPU. All dependencies will be installed during Theano installation.
 When talking about GPU - there are a few constraints.
 
-Theano's GPU limitations:
-
-    nVidia GPU only
-    supports only CUDA (OpenCL support is expected in near future)
-    While computing on GPU - use float32 only. (Float64 is requested, but not implemented yet)
+Theano's GPU *limitations*:
+  * **nVidia** GPU only
+  * supports only [CUDA](https://developer.nvidia.com/cuda-downloads) (OpenCL support is expected in near future)
+  * While computing on GPU - use **float32** only. (Float64 is requested, but not implemented yet)
 
 To perform GPU calculation you have to have:
-
-    Supported nVidia GPU
-    Appropriate nVidia driver installed
-    Appropriate CUDA toolkit installed (both 5.5 and 5.0 are supported)
+  * Supported **nVidia** GPU
+  * Appropriate nVidia **driver** installed
+  * Appropriate **CUDA toolkit** installed (both 5.5 and 5.0 are supported)
