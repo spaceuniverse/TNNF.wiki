@@ -7,7 +7,7 @@ Project already lived through several significant phases and was seriously re-fa
 It could be buggy, cause it is still under active development and don't think there will be any releases or stable branches. Neural networks and tools for them evolving too fast and there is no reasons to stick with one solution.
 
 Here are few notes you may find useful to start working with TNNF:
- 1. [[HowTo Install|HowTo Installation]]
+ 1. [HowTo Install](../blob/master/doc/HOWTO_Install.rst)
 
 
 
