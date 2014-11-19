@@ -1,6 +1,6 @@
 * [Python installation](#python-installation)
 * [Dependencies](#dependencies) (numpy, cuda, theano etc.)
-* SSBrain installation
+* [SSBrain installation](#ssbrain-installation)
 
 ### Python installation
 
@@ -70,3 +70,18 @@ To perform GPU calculation you have to have:
   * Supported **nVidia** GPU
   * Appropriate nVidia **driver** installed
   * Appropriate **CUDA toolkit** installed (both 5.5 and 5.0 are supported)
+
+### SSBrain installation
+
+There is no "installation" needed.
+
+SSBrain is a number of Python modules.
+
+The only thing you need:  
+
+1.Download latest version from [GitHub](https://github.com/spaceuniverse/TNNF)  
+2.Import it using standard Python syntax:
+  ```python
+import fTheanoNNclassCORE 
+  ```  
+3.You are ready to go!
