@@ -8,6 +8,7 @@ It could be buggy, cause it is still under active development and don't think th
 
 Here are few notes you may find useful to start working with TNNF:
  1. [HowTo Install](../blob/master/doc/HOWTO_Install.rst)
+ 1. [HowTo Simplest Example](../blob/master/doc/HOWTO_SimplestExample.rst)
 
 
 
