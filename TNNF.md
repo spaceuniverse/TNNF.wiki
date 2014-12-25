@@ -1,3 +1,5 @@
+**Tiny Neural Network Framework (TNNF)** — Simple and light open source framework for building neural nets with different architectures. It includes many state of the art techniques in machine learning.
+
 The idea behind initial TNNF development was to implement most state-of-the-art ML algorithms, with acceptable performance on high-dimension data, and with ability to customize every step inside it.
 
 ### TNNF was developed to allow:
