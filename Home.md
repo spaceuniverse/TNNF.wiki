@@ -17,4 +17,6 @@ Modularity:
 
 At the moment, you can easily use and combine all listed library features: Part of them is layer-specific, so one can use “weight decay” on first level, “sparse” constraint on the second, etc. You are limited only with amount of available GPU’s memory that is used to store network’s weights and compute forward propagate for given batch of data.
 
-
+### References
+**TNNF’s documentation:** http://tnnf.readthedocs.org/en/latest/index.html
+**README:** https://github.com/spaceuniverse/TNNF/blob/master/README.txt
